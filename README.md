@@ -11,7 +11,7 @@
 ![Status](https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge)
 ![Queries](https://img.shields.io/badge/Queries-30+-orange?style=for-the-badge)
 
-**A production-ready SQL analytics platform demonstrating advanced database design, complex queries, and real-world business intelligence**
+**A SQL analytics project on e-commerce data, demonstrating database design, complex queries, and business intelligence reporting.**
 
 [Features](#-features) • [Quick Start](#-quick-start) • [Schema](#-database-schema) • [Queries](#-analytics-library) • [Documentation](#-documentation)
 
