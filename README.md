@@ -11,7 +11,7 @@
 ![Status](https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge)
 ![Queries](https://img.shields.io/badge/Queries-30+-orange?style=for-the-badge)
 
-**A SQL analytics project on e-commerce data, demonstrating database design, complex queries, and business intelligence reporting.**
+**A PostgreSQL analytics project for transactional e-commerce data, covering revenue, average order value, lifetime value, retention, cohort analysis, and reusable reporting views.**
 
 [Features](#-features) • [Quick Start](#-quick-start) • [Schema](#-database-schema) • [Queries](#-analytics-library) • [Documentation](#-documentation)
 
